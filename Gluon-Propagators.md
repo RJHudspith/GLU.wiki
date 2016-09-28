@@ -1,7 +1,7 @@
 GLU supports several gluon propagator calculations.
 
 ***
-## Gluon Propagators
+## Momentum Space Gluon Propagators
 
 A gluon propagator in momentum space is defined as 
 
@@ -52,3 +52,10 @@ We can define both spatial and temporal propagators
 ![](http://mathurl.com/jzlk8g5.png)
 
 ![](http://mathurl.com/j4bf3nw.png)
+
+***
+## Configuration Space Gluon Propagators
+
+Defining the configuration space gluon correlator via the momentum space convolution,
+
+http://mathurl.com/zskbjcv
