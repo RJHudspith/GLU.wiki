@@ -8,7 +8,7 @@ GLU (Gauge Link Utility) is designed to be a thread-parallel lattice field theor
 
 The code can be used for several gauge-y things:
 
-*  Momentum and configuration space [gluon propagator](https://github.com/RJHudspith/GLU/wiki/Cut-routines) measurements and three point correlation function measurements.
+*  Momentum and configuration space gluon propagator measurements and three point correlation function measurements.
 *  Topological Susceptibility, Static Potential measurements, Highly Improved field strength tensor.
 *  Support for several common gauge field configuration types.
 *  Fourier Accelerated Landau and Coulomb gauge fixing techniques.
