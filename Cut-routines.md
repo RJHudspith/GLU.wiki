@@ -35,6 +35,14 @@ The factor of e^{iaq_\mu/2} comes from the gauge fields being well approximated 
 ***
 # Momentum Space cutting routines
 
+The code supports three different types of momentum cuts:
+
+1. Psq cut -> adds all possible q^2 orbits up to a maximum value q_max^2
+
+2. Hypercubic cut -> includes all momenta up to ( |q_max|, |q_max|, |q_max| ... )
+
+3. Cylinder cut -> includes only off-axis momenta that lie on the body diagonals of the momentum-space lattice, e.g. in 4d a vector ( 4 , 0 , 0 , 0 ) would not lie in it but ( 2 , 2 , 2 , 2 ) would. They both lie on the same q^2 orbit but the one on the body diagonal has smaller rotational lattice artifacts. This is because rotational artifacts are of the order q_\mu^{2n} where n > 1. 
+
 ***
 # Things to do with momentum space gluons
 
