@@ -40,4 +40,4 @@ We can define both spatial and temporal propagators
 
 Defining the configuration space gluon correlator via the momentum space convolution,
 
-http://mathurl.com/zskbjcv
+![](http://mathurl.com/zskbjcv.png)
