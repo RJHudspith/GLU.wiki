@@ -27,7 +27,7 @@ The code can be used for several gauge-y things:
 *  [Cut Routines](https://github.com/RJHudspith/GLU/wiki/Cut-routines) Momentum and configuration space gluon propagator measurements and three point correlation function measurements.
 *  Topological Susceptibility, Static Potential measurements, Highly Improved field strength tensor.
 *  Support for several common gauge field configuration types.
-*  Fourier Accelerated Landau and Coulomb gauge fixing techniques.
+*  [Gauge Fixing](https://github.com/RJHudspith/GLU/wiki/Gauge-Fixing) Fourier Accelerated Landau and Coulomb gauge fixing techniques.
 *  Vectorised NC-generic linear algebra routines.
 *  Gauge field smearing routines, including hypercubically-blocked routines and the gradient flow.
 *  Routines for generating quenched U(1) configurations.
