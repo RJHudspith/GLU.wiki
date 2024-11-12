@@ -31,4 +31,4 @@ The code can be used for several gauge-y things:
 *  Vectorised NC-generic linear algebra routines.
 *  Gauge field smearing routines, including hypercubically-blocked routines and the gradient flow.
 *  Routines for generating quenched U(1) configurations.
-*  NC-generic heatbath overrelaxation routines.
+*  [Heatbath](https://github.com/RJHudspith/GLU/wiki/Heatbath) NC-generic heatbath overrelaxation routines.
