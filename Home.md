@@ -29,6 +29,6 @@ The code can be used for several gauge-y things:
 *  Support for several common gauge field configuration types.
 *  [Gauge Fixing](https://github.com/RJHudspith/GLU/wiki/Gauge-Fixing) Fourier Accelerated Landau and Coulomb gauge fixing techniques.
 *  Vectorised NC-generic linear algebra routines.
-*  Gauge field smearing routines, including hypercubically-blocked routines and the gradient flow.
+*  [Smearing](https://github.com/RJHudspith/GLU/wiki/Smearing) Gauge field smearing routines, including hypercubically-blocked routines and the gradient flow.
 *  Routines for generating quenched U(1) configurations.
 *  [Heatbath](https://github.com/RJHudspith/GLU/wiki/Heatbath) NC-generic heatbath overrelaxation routines.
