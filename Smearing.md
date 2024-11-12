@@ -8,8 +8,12 @@ This is all kicked of from this being set in the input file
 
 Of course there is support for the common (less so with LOG) smearings:
 
+       SMTYPE = {APE,STOUT,LOG}
+
 APE    https://inspirehep.net/literature/21836
+
 STOUT  https://arxiv.org/abs/hep-lat/0311018
+
 LOG    https://arxiv.org/abs/0709.4110
 
 And the strength is determined by the single parameter
@@ -33,7 +37,9 @@ And we have the following max number of iterations
 Of course this is just a schema so we support the above smearings in hypercubic form:
 
 HYP    https://arxiv.org/abs/hep-lat/0103029
+
 HEX    
+
 HYL
 
 These have different smearing parameters in the input file
