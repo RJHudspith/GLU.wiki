@@ -1,5 +1,25 @@
 We can use GLU for all sorts of field measurements, such as determining the static potential from Coulomb gauge-fixed links, measuring the topological correlator (or the slab definition) or just measuring the topological charge. For examples of it in action you can consult https://arxiv.org/pdf/1809.09117 this paper.
 
+These static potential and topological correlator are triggered via the
+
+       MODE = CUTTING
+
+Option in the input file followed by the
+
+       CUTTYPE = {STATIC_POTENTIAL,TOPOLOGICAL_SUSCEPTIBILITY}
+
+For the static potential
+
+       MAX_T = 7
+
+Gives the maximum length in time of the polyakov line and the field being read is expected to be in Coulomb gauge
+
+## A useful topology measurement
+
+Whereas the topology via smearing is triggered by the
+
+       MODE = SMEARING
+
 There is a combination of configure options that I like to use
 
        --enable-GIVENS_APE
